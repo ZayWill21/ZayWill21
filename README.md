@@ -23,7 +23,7 @@ Bachelor of Science in Information Technology - University of Central Florida GP
 Master of Science in Cybersecurity and Information Assurance - Western Governors University
 
 ## Inspiration
-One of my key aspirations is to inspire others to pursue careers in technology. By sharing my journey and knowledge, I aim to encourage underrepresented individuals to explore the endless possibilities in the tech industry.
+One of my key aspirations is to inspire others to pursue careers in technology. By sharing my journey and knowledge, I aim to encourage individuals to explore the endless possibilities in the tech industry.
 
 ## Interests and Current Learning
 👀 I’m interested in: Anime, Basketball

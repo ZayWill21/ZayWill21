@@ -19,15 +19,15 @@ Welcome to my GitHub profile! I'm a Cloud Support Engineer (DevOps) at AWS. I ai
 
 
 ## Education
-Bachelor of Science in Information Technology - University of Central Florida GPA 3.4,
+Bachelor of Science in Information Technology - University of Central Florida GPA 3.4 \n
 Master of Science in Cybersecurity and Information Assurance - Western Governors University
 
 ## Inspiration
 One of my key aspirations is to inspire others to pursue careers in technology. By sharing my journey and knowledge, I aim to encourage individuals to explore the endless possibilities in the tech industry.
 
 ## Interests and Current Learning
-👀 I’m interested in: Anime, Basketball,
-🌱 I’m currently learning: Automation,
+👀 I’m interested in: Anime, Basketball \n
+🌱 I’m currently learning: Automation \n
 💞️ I’m looking to collaborate on: Cloud, DevOps, Security,
 
 ## Contact
